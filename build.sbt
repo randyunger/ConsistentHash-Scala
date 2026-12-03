@@ -11,7 +11,3 @@ initialCommands in console := "import com.ungersoft.consistenthash._"
 libraryDependencies ++= Seq(
   "org.scalatest" %% "scalatest" % "1.9.1" % "test"
 )
-
-resolvers ++= Seq(
-	"Typesafe Repository" at "http://repo.typesafe.com/typesafe/releases/"
-)
